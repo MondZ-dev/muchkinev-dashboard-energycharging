@@ -9,6 +9,9 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
+        cockpit: "ev-button ev-button-cockpit",
+        glass: "ev-button ev-button-glass",
+        charge: "ev-button ev-button-charge",
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:

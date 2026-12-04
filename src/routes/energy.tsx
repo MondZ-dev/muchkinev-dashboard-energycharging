@@ -1,0 +1,3 @@
+import { createFileRoute } from '@tanstack/react-router';
+import { Energy } from '@/components/ev/energy';
+export const Route = createFileRoute('/energy')({ head: () => ({ meta: [{title: 'Energy & Charging | SARAWAK EV'}, {name: 'description', content: 'Monitor battery health, simulate charging and find nearby Sarawak EV charging stations.'}, {property: 'og:title', content: 'Energy & Charging | SARAWAK EV'}, {property: 'og:description', content: 'Battery monitoring, energy consumption and simulated charging for your electric vehicle.'}, {property: 'og:type', content: 'website'}, {name: 'twitter:card', content: 'summary_large_image'}] }), component: Energy });

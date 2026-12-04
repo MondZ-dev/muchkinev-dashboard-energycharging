@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep navigation on the existing TanStack Router; the root URL redirects to the dashboard to preserve the supported framework and a useful entry point.
+- Place reusable cockpit UI in src/components/ev and page entries in src/routes so the two views share the same shell.
+- Keep the simulated vehicle reducer browser-safe and provide it once in the root; battery and charging must survive navigation without external persistence.
+- Drive simulated charging through one provider-owned interval with cleanup; reducer tests enforce battery limits and control transitions.
+- Define cockpit colors, gradients, effects and responsive styling in src/styles.css and interactive button variants in the shared Button component to keep the reference design consistent.
