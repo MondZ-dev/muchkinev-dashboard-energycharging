@@ -10,12 +10,18 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ClimateRouteImport } from './routes/climate'
 import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as EnergyRouteImport } from './routes/energy'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ClimateRoute = ClimateRouteImport.update({
+  id: '/climate',
+  path: '/climate',
   getParentRoute: () => rootRouteImport,
 } as any)
 const DashboardRoute = DashboardRouteImport.update({
@@ -31,30 +37,34 @@ const EnergyRoute = EnergyRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/climate': typeof ClimateRoute
   '/dashboard': typeof DashboardRoute
   '/energy': typeof EnergyRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/climate': typeof ClimateRoute
   '/dashboard': typeof DashboardRoute
   '/energy': typeof EnergyRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/climate': typeof ClimateRoute
   '/dashboard': typeof DashboardRoute
   '/energy': typeof EnergyRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/dashboard' | '/energy'
+  fullPaths: '/' | '/climate' | '/dashboard' | '/energy'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/dashboard' | '/energy'
-  id: '__root__' | '/' | '/dashboard' | '/energy'
+  to: '/' | '/climate' | '/dashboard' | '/energy'
+  id: '__root__' | '/' | '/climate' | '/dashboard' | '/energy'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ClimateRoute: typeof ClimateRoute
   DashboardRoute: typeof DashboardRoute
   EnergyRoute: typeof EnergyRoute
 }
@@ -66,6 +76,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/climate': {
+      id: '/climate'
+      path: '/climate'
+      fullPath: '/climate'
+      preLoaderRoute: typeof ClimateRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/dashboard': {
@@ -87,6 +104,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ClimateRoute: ClimateRoute,
   DashboardRoute: DashboardRoute,
   EnergyRoute: EnergyRoute,
 }
