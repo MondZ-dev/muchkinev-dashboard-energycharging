@@ -42,3 +42,223 @@
 @media(max-width:900px) { .cockpit { grid-template-columns: 76px minmax(0,1fr); padding: 12px; gap: 14px; }.ev-sidebar { top: 12px; height: calc(100dvh - 24px); }.ev-sidebar .brand { margin: 30px auto 0; }.ev-sidebar .brand-copy,.ev-sidebar .menu-label,.ev-sidebar .nav-item span,.sidebar-bottom { display: none; }.ev-sidebar nav { margin: 45px 12px 0; }.ev-sidebar .nav-item { justify-content: center; padding: 0; }.ev-sidebar .skyline { width: 220px; left: -65px; opacity: .25; }.sidebar-collapse { display: none; }.cockpit-main { padding: 0 18px; }.status-header { gap: 15px; height: 80px; }.status-item { gap: 5px; }.status-icon { width: 29px; height: 32px; }.status-item strong { font-size: 10px; }.outside-status { display: none; }.status-item small,.clock small { font-size: 7px; }.dashboard-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 390px 245px 230px; gap: 16px; }.speed-panel { grid-column: 1; grid-row: 2 / 4; }.weather-panel { grid-column: 2; }.summary-panel { grid-column: 2; grid-row: 3; }.shortcut-panel { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 17px; min-height: 110px; }.shortcut-panel h2 { margin: 0; }.shortcut-panel p { margin: 0; flex: 1; }.shortcut-panel .ev-button { width: 120px; margin: 0; }.energy-grid { grid-template-columns: 1fr; grid-template-rows: auto; }.battery-panel,.charging-panel { min-height: 350px; }.battery-panel { padding: 25px; }.battery-numbers { justify-content: flex-start; gap: 60px; }.battery-illustration { max-width: 410px; }.consumption-panel { min-height: 290px; }.stations-panel { min-height: 290px; }.charging-buttons .ev-button { height: 52px; }.cockpit-footer>span:nth-child(2) { display: none; }.page-heading h1 { font-size: 25px; }.page-heading p { font-size: 10px; max-width: 330px; line-height: 1.6; }.page-heading .status-badge { font-size: 7px; padding: 8px 10px; }.page-heading { padding: 25px 0 23px; }.station-grid .station-card { height: 200px; }.panel-title h2 { font-size: 10px; }.station-card h3 { font-size: 11px; max-width: 150px; }.station-power { font-size: 8px; }.availability { font-size: 8px; } }
 @media(max-width:600px) { .cockpit,.cockpit.sidebar-compact { display: block; padding: 10px; }.ev-sidebar { display: none; }.ev-sidebar.mobile-open { display: flex; position: fixed; left: 10px; top: 10px; width: 240px; height: calc(100dvh - 20px); z-index: 40; box-shadow: 0 0 0 100vmax color-mix(in oklch, var(--navy-deep) 60%, transparent); }.ev-sidebar.mobile-open .brand { margin: 32px 24px 0; }.ev-sidebar.mobile-open .brand-copy,.ev-sidebar.mobile-open .menu-label,.ev-sidebar.mobile-open .nav-item span { display: block; }.ev-sidebar.mobile-open nav { margin: 0 19px; }.ev-sidebar.mobile-open .nav-item { justify-content: flex-start; padding: 0 16px; }.ev-sidebar.mobile-open .skyline { width: 100%; left: 0; }.ev-sidebar.mobile-open .sidebar-collapse { display: flex; bottom: auto; top: 8px; right: 8px; }.cockpit-main { padding: 0 14px; border-radius: 20px; }.status-header { gap: 10px; height: 77px; flex-wrap: wrap; justify-content: space-between; }.mobile-menu { display: inline-flex; width: 27px; }.status-item { gap: 4px; }.status-icon { display: none; }.status-item strong { font-size: 9px; }.status-item small,.clock small { font-size: 6px; }.status-item>svg { width: 18px; }.clock strong { font-size: 10px; }.status-header .bell-button { width: 27px; height: 31px; }.bell-button svg { width: 16px; }.header-spacer { display: none; }.page-heading { flex-wrap: wrap; padding: 22px 0 20px; gap: 12px; }.page-heading h1 { font-size: 25px; }.page-heading p { font-size: 10px; }.page-heading .status-badge { font-size: 8px; }.dashboard-grid { display: flex; flex-direction: column; gap: 16px; }.map-panel { height: 410px; }.vehicle-panel { height: 415px; }.speed-panel { height: 390px; }.speed-gauge svg { max-height: 260px; }.weather-panel { min-height: 230px; }.weather-content { padding: 24px; }.weather-content h2 { font-size: 10px; }.weather-content h3 { font-size: 25px; }.weather-content p { font-size: 12px; }.weather-updated { font-size: 10px; }.summary-panel { min-height: 260px; padding: 24px; }.summary-panel h2 { font-size: 11px; }.summary-numbers strong { font-size: 34px; }.summary-numbers span { font-size: 11px; }.summary-chart { height: 105px; }.shortcut-panel { min-height: 230px; flex-direction: column; align-items: flex-start; gap: 0; }.shortcut-panel h2 { margin-top: 13px; }.shortcut-panel p { margin: 10px 0; }.shortcut-panel .ev-button { width: 100%; margin-top: 10px; }.glass-panel { padding: 19px 16px; border-radius: 18px; }.energy-grid { gap: 16px; }.panel-title { gap: 5px; }.panel-title h2 { font-size: 9px; gap: 6px; }.panel-title .light-icon { width: 26px; height: 30px; }.health-badge { font-size: 7px; padding: 7px; }.battery-numbers { gap: 20px; justify-content: space-between; }.battery-numbers strong { font-size: 52px; }.battery-numbers>div:last-child strong { font-size: 31px; }.battery-numbers small { font-size: 8px; }.battery-numbers strong span { font-size: 24px; }.battery-numbers>div:last-child strong span { font-size: 14px; }.battery-controls { gap: 7px; }.battery-controls .ev-button { padding: 0 10px; font-size: 8px; }.battery-controls>small { font-size: 8px; }.charging-stats { grid-template-columns: 1.4fr .85fr .85fr; gap: 6px; }.charging-stats>div { padding: 13px 9px; }.charging-stats small { font-size: 7px; }.charging-stats strong { font-size: 21px; }.charging-stats>div:first-child strong { font-size: 10px; }.charging-buttons { gap: 8px; }.charging-buttons .ev-button { font-size: 8px; padding: 0 9px; height: 52px; }.charging-message { font-size: 8px; }.simulation-badge { font-size: 6px; }.consumption-numbers { gap: 10px; }.consumption-numbers strong { font-size: 27px; }.consumption-numbers>div:last-child strong { font-size: 23px; }.consumption-numbers strong span { font-size: 6px; }.consumption-numbers small { font-size: 7px; }.stations-panel { padding: 18px 11px 10px; }.stations-panel .panel-title h2 { font-size: 8px; }.stations-panel .panel-title h2 .light-icon { width: 22px; height: 27px; }.stations-panel .panel-title button { font-size: 8px; }.station-grid { gap: 6px; margin-top: 13px; }.station-grid .station-card { padding: 13px 5px 10px; height: 200px; }.station-card h3 { font-size: 8px; min-height: 35px; }.station-distance { font-size: 24px; }.station-distance span { font-size: 10px; }.availability { font-size: 6px; gap: 3px; padding: 5px 6px; }.station-power { font-size: 6px; gap: 4px; }.station-power svg { width: 9px; }.notification-popover { width: min(290px,85vw); }.modal-backdrop { padding: 12px; }.station-modal { padding: 17px; }.modal-heading h2 { font-size: 16px; }.station-modal .navigation-map { height: 390px; }.station-modal-info { font-size: 9px; }.car-image { padding-left: 45px; padding-right: 45px; }.vehicle-indicator.left { left: 23px; }.vehicle-indicator.right { right: 23px; }.vehicle-tabs button { font-size: 11px; padding: 0 12px; } }
 @media(prefers-reduced-motion:reduce) { *, *:before, *:after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+
+/* Climate Control */
+.climate-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 720px);
+  gap: 20px;
+  padding-bottom: 24px;
+}
+
+.climate-panel {
+  padding: 22px;
+  color: var(--panel-text);
+}
+
+.climate-panel .panel-title h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.climate-title-icon {
+  width: 19px;
+  height: 19px;
+  color: var(--turquoise);
+}
+
+.climate-live-pill {
+  padding: 7px 11px;
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 800;
+  color: var(--panel-muted);
+  background: var(--navy);
+  border: 1px solid var(--glass-highlight);
+}
+
+.climate-live-pill.active {
+  color: var(--emerald);
+  background: color-mix(in oklch, var(--emerald) 10%, var(--navy));
+}
+
+.climate-intro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  color: var(--panel-muted);
+  font-size: 10px;
+  padding: 22px 0;
+}
+
+.climate-intro svg {
+  color: var(--turquoise);
+}
+
+.temperature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.temperature-zone {
+  text-align: center;
+  padding: 8px 0 24px;
+}
+
+.temperature-zone:first-child {
+  border-right: 1px solid var(--glass-highlight);
+}
+
+.zone-label {
+  color: var(--panel-muted);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.temp-value {
+  color: var(--turquoise);
+  font-size: 48px;
+  font-weight: 300;
+  line-height: 1;
+  margin: 18px 0;
+}
+
+.temp-value sup {
+  position: relative;
+  top: -0.8em;
+  margin-left: 2px;
+  font-size: 17px;
+}
+
+.temp-controls {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.temp-controls button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+.fan-section {
+  padding: 23px 0;
+  border-top: 1px solid var(--glass-highlight);
+  border-bottom: 1px solid var(--glass-highlight);
+}
+
+.fan-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 19px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.fan-heading span,
+.fan-slider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fan-heading svg,
+.fan-heading small {
+  color: var(--turquoise);
+}
+
+.fan-heading small {
+  font-size: 10px;
+}
+
+.fan-slider {
+  color: var(--panel-muted);
+}
+
+.fan-scale {
+  display: flex;
+  justify-content: space-between;
+  margin: 11px 27px 0;
+  color: var(--panel-muted);
+  font-size: 9px;
+}
+
+.climate-options {
+  padding-top: 8px;
+}
+
+.climate-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 53px;
+  gap: 12px;
+  font-size: 11px;
+  border-bottom: 1px solid color-mix(in oklch, var(--glass-highlight) 55%, transparent);
+}
+
+.climate-option:last-child {
+  border-bottom: 0;
+}
+
+.climate-option span {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.climate-option svg {
+  width: 17px;
+  height: 17px;
+  color: var(--panel-muted);
+}
+
+.climate-option.enabled svg {
+  color: var(--turquoise);
+}
+
+.climate-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 19px 8px 3px;
+  color: var(--panel-muted);
+  font-size: 10px;
+}
+
+.climate-footer svg {
+  color: var(--emerald);
+}
+
+@media (max-width: 600px) {
+  .climate-panel {
+    padding: 18px 15px;
+  }
+
+  .temp-value {
+    font-size: 42px;
+  }
+
+  .climate-option {
+    font-size: 10px;
+  }
+}
+
+/* Climate Control - Green Text Theme */
+.climate-panel,
+.climate-panel * {
+  color: #86EFAC !important;
+}
+
+/* Climate Control - Green Text Theme */
+.climate-panel,
+.climate-panel * {
+  color: #151B54 !important;
+}
